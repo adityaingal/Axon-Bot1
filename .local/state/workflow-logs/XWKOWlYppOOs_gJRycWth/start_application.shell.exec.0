@@ -1,0 +1,157 @@
+[1;31merror[0m: [1mexternally-managed-environment[0m
+
+[31m×[0m This environment is externally managed
+[31m╰─>[0m This command has been disabled as it tries to modify the immutable
+[31m   [0m `/nix/store` filesystem.
+[31m   [0m 
+[31m   [0m To use Python with Nix and nixpkgs, have a look at the online documentation:
+[31m   [0m <https://nixos.org/manual/nixpkgs/stable/#python>.
+
+[1;35mnote[0m: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+[1;36mhint[0m: See PEP 668 for the detailed specification.
+/home/runner/workspace/cogs/commands/stats.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[0m * Serving Flask app 'CodeX'
+[0m * Debug mode: off
+[0m[H[2J[3J[0m[38;5;197m[[0m14:44:59[38;5;197m][0m -> [38;5;197m[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.85.34:5000[0m
+[0m[38;5;197m[[0m14:44:59[38;5;197m][0m -> [38;5;197m[33mPress CTRL+C to quit[0m[0m
+[0m[38;5;197m[[0m14:44:59[38;5;197m][0m -> [38;5;197mlogging in using static token[0m
+[0m[34m[1mLoaded cog: Help[0m
+[0m[34m[1mLoaded cog: General[0m
+[0m[34m[1mLoaded cog: Moderation[0m
+[0m[34m[1mLoaded cog: Automod[0m
+[0m[34m[1mLoaded cog: Welcomer[0m
+[0m[34m[1mLoaded cog: Fun[0m
+[0m[34m[1mLoaded cog: Games[0m
+[0m[34m[1mLoaded cog: Extra[0m
+[0m[34m[1mLoaded cog: Voice[0m
+[0m[34m[1mLoaded cog: Owner[0m
+[0m[34m[1mLoaded cog: Customrole[0m
+[0m[34m[1mLoaded cog: afk[0m
+[0m[34m[1mLoaded cog: Embed[0m
+[0m[34m[1mLoaded cog: Media[0m
+[0m[34m[1mLoaded cog: Ignore[0m
+[0m[34m[1mLoaded cog: TicketSystem[0m
+[0m[34m[1mLoaded cog: Logging[0m
+[0m[34m[1mLoaded cog: Invcrole[0m
+[0m[34m[1mLoaded cog: Steal[0m
+[0m[34m[1mLoaded cog: Ship[0m
+[0m[34m[1mLoaded cog: Timer[0m
+[0m[34m[1mLoaded cog: Blacklist[0m
+[0m[34m[1mLoaded cog: Block[0m
+[0m[34m[1mLoaded cog: Nightmode[0m
+[0m[34m[1mLoaded cog: Badges[0m
+[0m[34m[1mLoaded cog: Antinuke[0m
+[0m[34m[1mLoaded cog: Whitelist[0m
+[0m[34m[1mLoaded cog: Unwhitelist[0m
+[0m[34m[1mLoaded cog: Extraowner[0m
+[0m[34m[1mLoaded cog: Map[0m
+[0m[34m[1mLoaded cog: Blackjack[0m
+[0m[34m[1mLoaded cog: Slots[0m
+[0m[34m[1mLoaded cog: AutoBlacklist[0m
+[0m[34m[1mLoaded cog: Guild[0m
+[0m[34m[1mLoaded cog: Errors[0m
+[0m[34m[1mLoaded cog: Autorole2[0m
+[0m[34m[1mLoaded cog: Autorole[0m
+[0m[34m[1mLoaded cog: greet[0m
+[0m[34m[1mLoaded cog: AutoResponder[0m
+[0m[34m[1mLoaded cog: Mention[0m
+[0m[34m[1mLoaded cog: AutoRole[0m
+[0m[34m[1mLoaded cog: React[0m
+[0m[34m[1mLoaded cog: AntiMemberUpdate[0m
+[0m[34m[1mLoaded cog: AntiBan[0m
+[0m[34m[1mLoaded cog: AntiBotAdd[0m
+[0m[34m[1mLoaded cog: AntiChannelCreate[0m
+[0m[34m[1mLoaded cog: AntiChannelDelete[0m
+[0m[34m[1mLoaded cog: AntiChannelUpdate[0m
+[0m[34m[1mLoaded cog: AntiEveryone[0m
+[0m[34m[1mLoaded cog: AntiGuildUpdate[0m
+[0m[34m[1mLoaded cog: AntiIntegration[0m
+[0m[34m[1mLoaded cog: AntiKick[0m
+[0m[34m[1mLoaded cog: AntiPrune[0m
+[0m[34m[1mLoaded cog: AntiRoleCreate[0m
+[0m[34m[1mLoaded cog: AntiRoleDelete[0m
+[0m[34m[1mLoaded cog: AntiRoleUpdate[0m
+[0m[34m[1mLoaded cog: AntiWebhookUpdate[0m
+[0m[34m[1mLoaded cog: AntiWebhookCreate[0m
+[0m[34m[1mLoaded cog: AntiWebhookDelete[0m
+[0m[34m[1mLoaded cog: AntiSpam[0m
+[0m[34m[1mLoaded cog: AntiCaps[0m
+[0m[34m[1mLoaded cog: AntiLink[0m
+[0m[34m[1mLoaded cog: AntiInvite[0m
+[0m[34m[1mLoaded cog: AntiMassMention[0m
+[0m[34m[1mLoaded cog: Music[0m
+[0m[34m[1mLoaded cog: Stats[0m
+[0m[34m[1mLoaded cog: Emergency[0m
+[0m[34m[1mLoaded cog: Status[0m
+[0m[34m[1mLoaded cog: NoPrefix[0m
+[0m[34m[1mLoaded cog: FilterCog[0m
+[0m[34m[1mLoaded cog: AutoReaction[0m
+[0m[34m[1mLoaded cog: AutoReactListener[0m
+[0m[34m[1mLoaded cog: Ban[0m
+[0m[34m[1mLoaded cog: Unban[0m
+[0m[34m[1mLoaded cog: Mute[0m
+[0m[34m[1mLoaded cog: Unmute[0m
+[0m[34m[1mLoaded cog: Lock[0m
+[0m[34m[1mLoaded cog: Unlock[0m
+[0m[34m[1mLoaded cog: Hide[0m
+[0m[34m[1mLoaded cog: Unhide[0m
+[0m[34m[1mLoaded cog: Kick[0m
+[0m[34m[1mLoaded cog: Warn[0m
+[0m[34m[1mLoaded cog: Role[0m
+[0m[34m[1mLoaded cog: Message[0m
+[0m[34m[1mLoaded cog: Moderation[0m
+[0m[34m[1mLoaded cog: TopCheck[0m
+[0m[34m[1mLoaded cog: Snipe[0m
+[0m[34m[1mLoaded cog: Global[0m
+[0m[34m[1mLoaded cog: QR[0m
+[0m[34m[1mLoaded cog: VanityRoles[0m
+[0m[34m[1mLoaded cog: ReactionRoles[0m
+[0m[34m[1mLoaded cog: Messages[0m
+[0m[34m[1mLoaded cog: TranslateCog[0m
+[0m[34m[1mLoaded cog: FastGreet[0m
+[0m[34m[1mLoaded cog: Jail[0m
+[0m[34m[1mAll Axon Cogs loaded successfully.[0m
+[0m[34m[1mLoaded extension: cogs[0m
+[0m[32m[1m********************[0m
+[38;5;197m[[0m14:45:01[38;5;197m][0m -> [38;5;197m127.0.0.1 - - [14/Apr/2026 14:45:01] "GET / HTTP/1.1" 200 -[0m
+[0m[38;5;197m[[0m14:45:01[38;5;197m][0m -> [38;5;197mShard ID 0 has connected to Gateway (Session ID: c6e1e8b099c3d48864fbb50b461ae2c2).[0m
+[0m[38;5;197m[[0m14:45:07[38;5;197m][0m -> [38;5;197mShard ID 1 has connected to Gateway (Session ID: e64397f0a3649c9c05052bbba7c6a718).[0m
+[0m[38;5;197m[[0m14:45:07[38;5;197m][0m -> [38;5;197m127.0.0.1 - - [14/Apr/2026 14:45:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -[0m
+[0m[0m
+           [1;31m
+
+ ▄████▄   ▒█████  ▓█████▄ ▓█████ ▒██   ██▒
+▒██▀ ▀█  ▒██▒  ██▒▒██▀ ██▌▓█   ▀ ▒▒ █ █ ▒░
+▒▓█    ▄ ▒██░  ██▒░██   █▌▒███   ░░  █   ░
+▒▓▓▄ ▄██▒▒██   ██░░▓█▄   ▌▒▓█  ▄  ░ █ █ ▒ 
+▒ ▓███▀ ░░ ████▓▒░░▒████▓ ░▒████▒▒██▒ ▒██▒
+░ ░▒ ▒  ░░ ▒░▒░▒░  ▒▒▓  ▒ ░░ ▒░ ░▒▒ ░ ░▓ ░
+  ░  ▒     ░ ▒ ▒░  ░ ▒  ▒  ░ ░  ░░░   ░▒ ░
+░        ░ ░ ░ ▒   ░ ░  ░    ░    ░    ░  
+░ ░          ░ ░     ░       ░  ░ ░    ░  
+░                  ░                      
+
+           [0m
+           [0m
+[0mLoaded & Online![0m
+[0mLogged in as: embrz.gg#6645[0m
+[0mConnected to: 2 guilds[0m
+[0mConnected to: 103 users[0m
+[0mSynced Total 219 Client Commands and 98 Slash Commands[0m
+[0mCommand failed: 404 Not Found (error code: 10015): Unknown Webhook[0m
+Traceback (most recent call last):
+[0m[0m  File "/home/runner/workspace/CodeX.py", line 104, in on_command_completion
+    await webhook.send(embed=embed)
+[0m[0m  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/discord/webhook/async_.py", line 1909, in send
+    data = await adapter.execute_webhook(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m[0m  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+[0m[0mdiscord.errors.NotFound: 404 Not Found (error code: 10015): Unknown Webhook
+[0m[0mAn unexpected error occurred Auto react owner mention: 400 Bad Request (error code: 10014): Unknown Emoji[0m
+[0mAn unexpected error occurred Auto react owner mention: 400 Bad Request (error code: 10014): Unknown Emoji[0m
+[0mAn unexpected error occurred Auto react owner mention: 400 Bad Request (error code: 10014): Unknown Emoji[0m
